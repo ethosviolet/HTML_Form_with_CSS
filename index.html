@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="author" content="Jacob Hobzek">
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="css/style.css" rel="stylesheet" type="text/css">
+    <title>Results</title>
+</head>
+<body>
+    <form action="results.html" method="GET">
+        <div class="container1"> <div class="child">
+            <label>
+                First Name
+                <input type="email" name="fname" id="fname" placeholder="First Name" required>
+            </label>
+        </div>
+        <div class="child">
+            <label>
+                Email
+                <input type="email" name="email" id="email" placeholder="Email" required>
+            </label>
+        </div>
+        <div class="child">
+            <label>
+                Age
+                <input type="number" name="age" id="age" min="18" max="130" step="1" placeholder="Enter Age" required>
+            </label>
+        </div>
+   <div class="child">
+    <label>
+        Birthday
+        <input type="date" name="date" id="date" required min="1900-01-01">
+    </label>
+</div></div>
+<div class="container2"> <div class="child">
+    <label for="phoneNumber">Phone</label>
+    <input type="tel" name="phoneNumber" id="phoneNumber">
+</div>
+<div class="child">
+    Favorite Season:
+</div>
+<div class="child">
+    <label>
+        Winter
+        <input type="checkbox" name="Winter" id="Winter">
+    </label>
+</div>
+<div class="child">
+    <label>
+        Summer
+        <input type="checkbox" name="Summer" id="Summer">
+    </label>
+</div></div>
+<div class="container1"> <div class="child">
+    <label>
+        User Name
+        <input type="text" name="username" id="username" placeholder="Username" required>
+    </label>
+</div>
+<div class="child">
+    <label>
+        Password
+        <input type="password" name="password" id="password" placeholder="Password" required>
+    </label>
+</div>
+<div class="child">
+    <label>
+        Comments
+        <textarea name="comments" id="comments" cols="30" rows="5"></textarea>
+    </label>
+</div></div>
+<div class="container3"> <div class="child">
+    <input type="submit" value="Submit">
+</div></div>
+<div class="container3"> <div class="child">
+    Do you prefer Nighttime or Daytime
+    <label>
+        Night
+        <input type="radio" name="preference" id="night" value="Night">
+</label>
+<label>
+    Day
+<input type="radio" name="preference" id="day" value="Day">
+</label>
+</div> </div>
+<div class="container1"> <div class="child">
+    <label for="faveDay">Favorite Weekday</label>
+    <select name="faveDay" id="faveDay" multiple>
+        <option value="Monday">Monday</option>
+        <option value="Tuesday" label="Tuesday"></option>
+        <option label="Wednesday">Wednesday</option>
+        <option value="Thursday">Thursday</option>
+        <option value="Friday" selected>Friday</option>
+        <option value="Saturday">Saturday</option>
+        <option value="Sunday">Sunday</option>
+    </select>
+</div>
+<div class="child">
+    <textarea name="opinion" id="opinion">Tell us what you think</textarea>
+</div>
+<div class="child">
+    <label for="url">URL</label>
+    <input type="url" name="webUrl" id="webUrl">
+</div> </div>
+<div class="container3"> <div class="child">
+    <label for="favecolor">Favorite Color</label>
+    <input type="color" name="favecolor" id="favecolor">
+</div>
+    <input type="hidden" name="sessionId" id="sessionId"
+    value="secretRandomNumberUsedtoManageTheSession">
+<div class="child">
+    <button type="reset">Reset</button>
+    <button type="submit">Submit</button>
+</div> </div>
+</form> 
+<div class="container3"> <div class="child">
+    <form action="results.html" method="GET" enctype="multipart/form-data">
+        <input type="file" name="fileUpload" id="fileUpload">
+     </form>
+</div></div>
+</body>
+</html>
